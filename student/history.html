@@ -22,7 +22,7 @@
   </nav>
   <div class="sidebar-footer">
     <div style="color:rgba(255,255,255,0.6); font-size:0.82rem;">Logged in as</div>
-    <div style="color:white; font-weight:600; font-size:0.9rem;" id="sidebarName">Arjun Mehta</div>
+    <div style="color:white; font-weight:600; font-size:0.9rem;" id="sidebarName">Guna Selvi B</div>
     <a href="../login.html" style="color:rgba(255,255,255,0.45); font-size:0.8rem; display:block; margin-top:0.35rem;" onclick="sessionStorage.clear()">Logout →</a>
   </div>
 </aside>
@@ -33,7 +33,7 @@
       <button id="sidebarToggle" style="background:none;border:none;font-size:1.4rem;cursor:pointer;color:var(--text);">☰</button>
       <div class="topbar-title">Attendance History</div>
     </div>
-    <div class="topbar-user"><div class="user-avatar" id="userInitial">A</div><span id="topbarName">Arjun Mehta</span></div>
+    <div class="topbar-user"><div class="user-avatar" id="userInitial">A</div><span id="topbarName">Guna Selvi B</span></div>
   </div>
 
   <div class="dashboard-content">
@@ -84,7 +84,7 @@
 
 <script src="../public/js/main.js"></script>
 <script>
-const name = sessionStorage.getItem('studentName') || 'Arjun Mehta';
+const name = sessionStorage.getItem('studentName') || 'Guna Selvi B';
 document.getElementById('sidebarName').textContent = name;
 document.getElementById('topbarName').textContent = name;
 document.getElementById('userInitial').textContent = name[0];

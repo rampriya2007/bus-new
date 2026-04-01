@@ -74,8 +74,8 @@ if __name__ == "__main__":
     print("=" * 50)
 
     # Run tests
-    test_mark_attendance("23UCA137", "morning")
-    test_mark_attendance("23UCS118", "evening")
-    test_get_attendance("23UCA137")
+    test_mark_attendance("23UMS015", "morning")
+    test_mark_attendance("23UAI117", "evening")
+    test_get_attendance("23UMS015")
 
     print("\n[TEST] All tests complete!")

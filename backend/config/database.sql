@@ -16,7 +16,7 @@ USE bustrack_db;
 -- ============================================
 CREATE TABLE IF NOT EXISTS students (
     id            INT AUTO_INCREMENT PRIMARY KEY,
-    student_id    VARCHAR(20)  NOT NULL UNIQUE,   -- Student register number, e.g. 23UCA137
+    student_id    VARCHAR(20)  NOT NULL UNIQUE,   -- Student register number, e.g. 23UMS015
     name          VARCHAR(100) NOT NULL,
     class         VARCHAR(20)  DEFAULT NULL,
     route         VARCHAR(30)  DEFAULT NULL,
@@ -98,12 +98,12 @@ CREATE TABLE IF NOT EXISTS bus_routes (
 -- SEED DATA - Demo Students
 -- ============================================
 INSERT IGNORE INTO students (student_id, name, class, route, parent_phone, password) VALUES
-('23UCA137', 'Arjun Mehta',  '10-A', 'Tirupur',   '+919876543210', SHA2('student123', 256)),
-('23UCS118', 'Priya Sharma', '9-B',  'Padiyur',   '+918765432109', SHA2('student123', 256)),
-('23UCA142', 'Ravi Kumar',   '8-C',  'Tirupur',   '+917654321098', SHA2('student123', 256)),
-('23UCS121', 'Anjali Patel', '11-A', 'Avinashi',  '+916543210987', SHA2('student123', 256)),
-('23UCA155', 'Suresh Verma', '7-B',  'Palladam',  '+915432109876', SHA2('student123', 256)),
-('23UCS109', 'Meena Gupta',  '10-B', 'Kangeyam',  '+914321098765', SHA2('student123', 256));
+('23UMS015', 'Guna Selvi B',    'B.Sc.Mathemetics(Aided)', 'A11', '+919876543210', SHA2('student123', 256)),
+('23UAI117', 'Hema Priya V',    'B.Sc CS with AI',         'A17', '+918765432109', SHA2('student123', 256)),
+('23UND021', 'Monika R',        'B.Sc N&D(Aided)',         'A23', '+917654321098', SHA2('student123', 256)),
+('23UCA161', 'Siva Selvi M',    'BCA',                     'A42', '+916543210987', SHA2('student123', 256)),
+('23UAI155', 'Vinothini M',     'B.Sc CS with AI',         'A50', '+915432109876', SHA2('student123', 256)),
+('23UCO128', 'Vishnu Priya P J','B.Com',                   'A11', '+914321098765', SHA2('student123', 256));
 
 -- SEED DATA - Admin User
 INSERT IGNORE INTO admin_users (username, password, name) VALUES
@@ -111,12 +111,11 @@ INSERT IGNORE INTO admin_users (username, password, name) VALUES
 
 -- SEED DATA - Bus Routes
 INSERT IGNORE INTO bus_routes (route_name, area, bus_number, driver_name, driver_phone, morning_time, evening_time, start_point, end_point, total_seats, stops) VALUES
-('Tirupur',    'Tirupur New Bus Stand Corridor', 'TN 28 BZ 9988', 'Ramesh Kumar', '+919876500001', '07:15:00', '16:30:00', 'Tirupur New Bus Stand', 'Campus Main Gate', 40, '["Tirupur New Bus Stand","PN Road","Pushpa Theatre","Kumar Nagar","Campus Main Gate"]'),
-('Padiyur',    'Padiyur Textile Belt',           'TN 28 CA 4521', 'Suresh Yadav',  '+919876500002', '06:55:00', '16:45:00', 'Padiyur Junction', 'Campus Main Gate', 38, '["Padiyur Junction","Veerapandi Pirivu","Mangalam Road","Railway Feeder Road","Campus Main Gate"]'),
-('Avinashi',   'Avinashi Highway Stretch',       'TN 39 AK 7712', 'Mahesh Singh',  '+919876500003', '07:30:00', '16:15:00', 'Avinashi Bus Stand', 'Campus Main Gate', 42, '["Avinashi Bus Stand","Palangarai","Perumanallur","Ring Road","Campus Main Gate"]'),
-('Palladam',   'Palladam Town Route',            'TN 37 CQ 1034', 'Dinesh Patel',  '+919876500004', '07:00:00', '17:00:00', 'Palladam Depot', 'Campus Main Gate', 36, '["Palladam Depot","Kethanur","Semmipalayam","Market Road","Campus Main Gate"]'),
-('Kangeyam',   'Kangeyam Extension',             'TN 33 DF 8861', 'Vijay Sharma',  '+919876500005', '06:45:00', '16:30:00', 'Kangeyam Bus Stand', 'Campus Main Gate', 40, '["Kangeyam Bus Stand","Chennimalai Road","Collector Office Stop","Library Road","Campus Main Gate"]'),
-('Dharapuram', 'Dharapuram Outer Ring',          'TN 47 L 2209',  'Arun Verma',    '+919876500006', '07:45:00', '16:00:00', 'Dharapuram Roundana', 'Campus Main Gate', 40, '["Dharapuram Roundana","Bypass Road","Green Park Stop","Flyover Junction","Campus Main Gate"]');
+('A11', 'Kangayam to Kundadam', 'A11', 'Ramesh Kumar', '+919876500001', '07:15:00', '16:30:00', 'Kangayam', 'Kundadam', 40, '["Kangayam","Sampanthampalayam","Thayampalayam","Avinashipalayam","Koduvai","Vanjipalayam","Vengipalayam","Kundadam"]'),
+('A17', 'GH to Vellakovil', 'A17', 'Suresh Yadav', '+919876500002', '06:55:00', '16:45:00', 'GH', 'Vellakovil', 38, '["GH","Kalaimattusilai","Moolapalayam","Palliyuthu","Arachalur","Palayakottai","Nathakadaiyur","Kuttapalayam","Metankattuvalasu","Muthur","Mettupalayam","Vellakovil"]'),
+('A23', 'Pungamvadi to Dharapuram', 'A23', 'Mahesh Singh', '+919876500003', '07:30:00', '16:15:00', 'Pungamvadi', 'Dharapuram', 42, '["Pungamvadi","Perundurai RS","Ulagapuram","chennaimalai","Nallroad","Kangayam","Vattamalai","Uthuyur","Kullayeepalayam","Dharapuram"]'),
+('A42', 'Sangagiri to Vinayaga Mission', 'A42', 'Dinesh Patel', '+919876500004', '07:00:00', '17:00:00', 'Sangagiri', 'Vinayaga Mission', 36, '["Sangagiri","Magudanchanadi","Kakkapalayam","Attayampatti","Elampollai","Vinayaga Mission"]'),
+('A50', 'Velayuthampalayam to Modakurichi', 'A50', 'Vijay Sharma', '+919876500005', '07:45:00', '16:00:00', 'Velayuthampalayam', 'Modakurichi', 40, '["Velayuthampalayam","Noyyal","Salapudur","Othakkadai","Ammankovil","Elumathur","Modakurichi"]');
 
 -- ============================================
 -- USEFUL QUERIES (for reference)

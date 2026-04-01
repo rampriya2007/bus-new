@@ -5,11 +5,11 @@
 window.BusTrackConfig = {
   routes: [
     {
-      route: 'Tirupur',
-      area: 'Tirupur New Bus Stand Corridor',
-      busNumber: 'TN 28 BZ 9988',
-      startPoint: 'Tirupur New Bus Stand',
-      endPoint: 'Campus Main Gate',
+      route: 'A11',
+      area: 'Kangayam to Kundadam',
+      busNumber: 'A11',
+      startPoint: 'Kangayam',
+      endPoint: 'Kundadam',
       morningTime: '7:15 AM',
       eveningTime: '4:30 PM',
       totalSeats: 40,
@@ -17,14 +17,14 @@ window.BusTrackConfig = {
       availableSeats: 8,
       driver: 'Ramesh Kumar',
       driverPhone: '+91 98765 00001',
-      stops: ['Tirupur New Bus Stand', 'PN Road', 'Pushpa Theatre', 'Kumar Nagar', 'Campus Main Gate']
+      stops: ['Kangayam', 'Sampanthampalayam', 'Thayampalayam', 'Avinashipalayam', 'Koduvai', 'Vanjipalayam', 'Vengipalayam', 'Kundadam']
     },
     {
-      route: 'Padiyur',
-      area: 'Padiyur Textile Belt',
-      busNumber: 'TN 28 CA 4521',
-      startPoint: 'Padiyur Junction',
-      endPoint: 'Campus Main Gate',
+      route: 'A17',
+      area: 'GH to Vellakovil',
+      busNumber: 'A17',
+      startPoint: 'GH',
+      endPoint: 'Vellakovil',
       morningTime: '6:55 AM',
       eveningTime: '4:45 PM',
       totalSeats: 38,
@@ -32,14 +32,14 @@ window.BusTrackConfig = {
       availableSeats: 9,
       driver: 'Suresh Yadav',
       driverPhone: '+91 98765 00002',
-      stops: ['Padiyur Junction', 'Veerapandi Pirivu', 'Mangalam Road', 'Railway Feeder Road', 'Campus Main Gate']
+      stops: ['GH', 'Kalaimattusilai', 'Moolapalayam', 'Palliyuthu', 'Arachalur', 'Palayakottai', 'Nathakadaiyur', 'Kuttapalayam', 'Metankattuvalasu', 'Muthur', 'Mettupalayam', 'Vellakovil']
     },
     {
-      route: 'Avinashi',
-      area: 'Avinashi Highway Stretch',
-      busNumber: 'TN 39 AK 7712',
-      startPoint: 'Avinashi Bus Stand',
-      endPoint: 'Campus Main Gate',
+      route: 'A23',
+      area: 'Pungamvadi to Dharapuram',
+      busNumber: 'A23',
+      startPoint: 'Pungamvadi',
+      endPoint: 'Dharapuram',
       morningTime: '7:30 AM',
       eveningTime: '4:15 PM',
       totalSeats: 42,
@@ -47,14 +47,14 @@ window.BusTrackConfig = {
       availableSeats: 11,
       driver: 'Mahesh Singh',
       driverPhone: '+91 98765 00003',
-      stops: ['Avinashi Bus Stand', 'Palangarai', 'Perumanallur', 'Ring Road', 'Campus Main Gate']
+      stops: ['Pungamvadi', 'Perundurai RS', 'Ulagapuram', 'chennaimalai', 'Nallroad', 'Kangayam', 'Vattamalai', 'Uthuyur', 'Kullayeepalayam', 'Dharapuram']
     },
     {
-      route: 'Palladam',
-      area: 'Palladam Town Route',
-      busNumber: 'TN 37 CQ 1034',
-      startPoint: 'Palladam Depot',
-      endPoint: 'Campus Main Gate',
+      route: 'A42',
+      area: 'Sangagiri to Vinayaga Mission',
+      busNumber: 'A42',
+      startPoint: 'Sangagiri',
+      endPoint: 'Vinayaga Mission',
       morningTime: '7:00 AM',
       eveningTime: '5:00 PM',
       totalSeats: 36,
@@ -62,16 +62,31 @@ window.BusTrackConfig = {
       availableSeats: 9,
       driver: 'Dinesh Patel',
       driverPhone: '+91 98765 00004',
-      stops: ['Palladam Depot', 'Kethanur', 'Semmipalayam', 'Market Road', 'Campus Main Gate']
+      stops: ['Sangagiri', 'Magudanchanadi', 'Kakkapalayam', 'Attayampatti', 'Elampollai', 'Vinayaga Mission']
+    },
+    {
+      route: 'A50',
+      area: 'Velayuthampalayam to Modakurichi',
+      busNumber: 'A50',
+      startPoint: 'Velayuthampalayam',
+      endPoint: 'Modakurichi',
+      morningTime: '7:45 AM',
+      eveningTime: '4:00 PM',
+      totalSeats: 40,
+      assignedStudents: 30,
+      availableSeats: 10,
+      driver: 'Vijay Sharma',
+      driverPhone: '+91 98765 00005',
+      stops: ['Velayuthampalayam', 'Noyyal', 'Salapudur', 'Othakkadai', 'Ammankovil', 'Elumathur', 'Modakurichi']
     }
   ],
   demoStudent: {
-    registerNumber: '23UCA137',
-    name: 'Arjun Mehta',
-    route: 'Tirupur',
-    busNumber: 'TN 28 BZ 9988',
-    startPoint: 'Tirupur New Bus Stand',
-    endPoint: 'Campus Main Gate',
+    registerNumber: '23UMS015',
+    name: 'Guna Selvi B',
+    route: 'A11',
+    busNumber: 'A11',
+    startPoint: 'Kangayam',
+    endPoint: 'Kundadam',
     availableSeats: 8,
     parentPhoneMasked: '+91 98765 ****',
     parentMessagePreview: 'Your child has boarded the bus at 8:45 AM.'

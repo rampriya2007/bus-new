@@ -68,7 +68,7 @@
       <button onclick="document.getElementById('addModal').classList.remove('open')" style="background:none;border:none;font-size:1.5rem;cursor:pointer;color:var(--text-muted);">×</button>
     </div>
     <div id="addAlert"></div>
-    <div class="form-group"><label class="form-label">Student Register Number *</label><input type="text" id="newId" class="form-control" placeholder="e.g. 23UCA137" /></div>
+    <div class="form-group"><label class="form-label">Student Register Number *</label><input type="text" id="newId" class="form-control" placeholder="e.g. 23UMS015" /></div>
     <div class="form-group"><label class="form-label">Full Name *</label><input type="text" id="newName" class="form-control" placeholder="e.g. Ramesh Gupta" /></div>
     <div class="form-group"><label class="form-label">Class / Section</label><input type="text" id="newClass" class="form-control" placeholder="e.g. 10-A" /></div>
     <div class="form-group"><label class="form-label">Route</label><select class="form-control" id="newRoute"></select></div>
@@ -84,10 +84,12 @@
 <script src="../public/js/main.js"></script>
 <script>
 const studentRows = [
-  { registerNo: '23UCA137', name: 'Arjun Mehta', className: '10-A', route: 'Tirupur', phone: '+91 98765 43210' },
-  { registerNo: '23UCS118', name: 'Priya Sharma', className: '9-B', route: 'Padiyur', phone: '+91 87654 32109' },
-  { registerNo: '23UCA142', name: 'Ravi Kumar', className: '8-C', route: 'Tirupur', phone: '+91 76543 21098' },
-  { registerNo: '23UCS121', name: 'Anjali Patel', className: '11-A', route: 'Avinashi', phone: '+91 65432 10987' }
+  { registerNo: '23UMS015', name: 'Guna Selvi B', className: 'B.Sc.Mathemetics(Aided)', route: 'A11', phone: '+91 98765 43210' },
+  { registerNo: '23UAI117', name: 'Hema Priya V', className: 'B.Sc CS with AI', route: 'A17', phone: '+91 87654 32109' },
+  { registerNo: '23UND021', name: 'Monika R', className: 'B.Sc N&D(Aided)', route: 'A23', phone: '+91 76543 21098' },
+  { registerNo: '23UCA161', name: 'Siva Selvi M', className: 'BCA', route: 'A42', phone: '+91 65432 10987' },
+  { registerNo: '23UAI155', name: 'Vinothini M', className: 'B.Sc CS with AI', route: 'A50', phone: '+91 54321 09876' },
+  { registerNo: '23UCO128', name: 'Vishnu Priya P J', className: 'B.Com', route: 'A11', phone: '+91 43210 98765' }
 ];
 
 document.getElementById('sidebarToggle').addEventListener('click',()=>{document.getElementById('sidebar').classList.toggle('open');document.getElementById('overlay').classList.toggle('active');});

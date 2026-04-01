@@ -163,8 +163,8 @@ def identify_student(fingerprint_data: str) -> dict:
     # In real use: match fingerprint_data against stored templates
     log("🔍 Identifying student from fingerprint...", Colors.BLUE)
     time.sleep(0.5)
-    log("✅ Student identified: 23UCA137 (Arjun Mehta)", Colors.GREEN)
-    return {"success": True, "student_id": "23UCA137", "name": "Arjun Mehta"}
+    log("✅ Student identified: 23UMS015 (Guna Selvi B)", Colors.GREEN)
+    return {"success": True, "student_id": "23UMS015", "name": "Guna Selvi B"}
 
 # ============================================================
 # STEP 4: Send Attendance to PHP Backend
@@ -174,7 +174,7 @@ def mark_attendance(student_id: str, attendance_type: str, pid_data: str = "") -
     Sends a POST request to the PHP attendance API.
     
     Args:
-        student_id: Student register number (e.g., 23UCA137)
+        student_id: Student register number (e.g., 23UMS015)
         attendance_type: 'morning' or 'evening'
         pid_data: Fingerprint PID data (optional, for audit)
     """
@@ -252,7 +252,7 @@ def run_attendance_process(attendance_type: str, demo_mode: bool = False):
     print(f"{'='*50}{Colors.RESET}\n")
 
     if demo_mode:
-        student_id = input(f"{Colors.CYAN}Enter Register Number (demo): {Colors.RESET}").strip() or "23UCA137"
+        student_id = input(f"{Colors.CYAN}Enter Register Number (demo): {Colors.RESET}").strip() or "23UMS015"
         result = demo_attendance(student_id, attendance_type)
         return result
 

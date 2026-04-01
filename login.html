@@ -43,7 +43,7 @@
 
     <div class="soft-panel" style="margin-bottom:1rem;">
       <div class="info-label" id="idHelperLabel">Student Access</div>
-      <div class="info-value" id="idHelperText">Sign in using your register number, for example `23UCA137`.</div>
+      <div class="info-value" id="idHelperText">Sign in using your register number, for example `23UMS015`.</div>
     </div>
 
     <div class="form-group">
@@ -62,7 +62,7 @@
     <div class="soft-panel" style="margin-top:1.25rem;">
       <div class="info-label">Demo Credentials</div>
       <div style="font-size:0.88rem; color:var(--text-muted); line-height:1.7;">
-        Student: <span class="mono">23UCA137</span> / <span class="mono">student123</span><br>
+        Student: <span class="mono">23UMS015</span> / <span class="mono">student123</span><br>
         Admin: <span class="mono">admin</span> / <span class="mono">admin123</span>
       </div>
     </div>
@@ -84,7 +84,7 @@ function switchRole(role) {
   document.getElementById('loginId').placeholder = role === 'student' ? 'Enter your register number' : 'Enter admin username';
   document.getElementById('idHelperLabel').textContent = role === 'student' ? 'Student Access' : 'Admin Access';
   document.getElementById('idHelperText').textContent = role === 'student'
-    ? 'Sign in using your register number, for example 23UCA137.'
+    ? 'Sign in using your register number, for example 23UMS015.'
     : 'Use the admin username configured in the backend database.';
 }
 

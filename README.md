@@ -196,7 +196,7 @@ Mark attendance.
 {
   "success": true,
   "message": "Morning attendance marked successfully",
-  "student_name": "Arjun Mehta",
+  "student_name": "Guna Selvi B",
   "student_id": "STU001",
   "type": "morning",
   "time": "07:22:15",
